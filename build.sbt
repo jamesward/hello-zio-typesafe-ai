@@ -3,7 +3,7 @@ name := "hello-zio-typesafe-ai"
 scalaVersion := "3.10.1"
 
 libraryDependencies ++= Seq(
-  "com.jamesward" %% "zio-bedrock" % "0.2.1",
+  "com.jamesward" %% "zio-bedrock" % "0.2.2",
   "com.jamesward" %% "zio-decisions" % "0.2.1",
   "com.jamesward" %% "zio-http-mcp" % "0.16.2",
 
